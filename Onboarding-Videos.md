@@ -11,3 +11,6 @@ Video: [https://web.microsoftstream.com/video/f4f78e48-95ab-4919-8cc0-3c6021d860
 Misc > SmartForms
 
 Organziations > Organization Interface Methods
+
+Content System = CMS <--- ito ata yung naaaccess ng org e
+Sa CMS dapat laging magVPN. 
