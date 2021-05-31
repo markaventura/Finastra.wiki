@@ -2,4 +2,5 @@
 
 Explore Guides
 
-**Week 1**
+Week 1
+* [Finlearn Courses](https://github.com/markaventura/Finastra/wiki/Finlearn-Courses)
