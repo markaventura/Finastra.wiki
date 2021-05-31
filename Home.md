@@ -10,3 +10,4 @@ Week 2
 
 Week 3
 * Request Access for Tools/Accounts 
+* [Onboarding Videos](https://github.com/markaventura/Finastra/wiki/Onboarding-Videos)
