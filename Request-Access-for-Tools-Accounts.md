@@ -27,7 +27,15 @@
   
   
 * [Kimble](https://github.com/markaventura/Finastra/wiki/Service-Now-Request:-Kimble)
+  * https://finastra.lightning.force.com/lightning/n/KimbleOne__MyTimesheet
+
 * [EPM](https://github.com/markaventura/Finastra/wiki/Service-Now-Request:-EPM)
+  * http://project.harlandfs.com/pwa/timesheet.aspx
+
 * [Jira](https://github.com/markaventura/Finastra/wiki/Service-Now-Request:-Jira)
+  * https://jira.finastra.com/projects/MLZPM
+
 * [Service Now Request: CMS (admin.malauzai.com)](https://github.com/markaventura/Finastra/wiki/Service-Now-Request:-CMS-(admin.malauzai.com))
+  * https://admin.malauzai.com/
+
 * [Microsoft Visual Studio Professional](https://github.com/markaventura/Finastra/wiki/Service-Now-Request:-Microsoft-Visual-Studio-Professional)
