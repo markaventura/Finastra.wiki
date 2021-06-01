@@ -11,3 +11,10 @@ Week 2
 Week 3
 * [Request Access for Tools/Accounts](https://github.com/markaventura/Finastra/wiki/Request-Access-for-Tools-Accounts)
 * [Onboarding Videos](https://github.com/markaventura/Finastra/wiki/Onboarding-Videos)
+
+To Read:
+
+* [SAMI Pipeline Git Flow](https://confluence.finastra.com/pages/viewpage.action?spaceKey=SER&title=SAMI+Pipeline+Git+Flow)
+* [Ruby Best Practices](https://confluence.finastra.com/display/SER/Ruby+Best+Practices)
+* [Deploying to UAT04](https://confluence.finastra.com/display/SER/Deploying+to+UAT04)
+* [SAMI Interfaces](https://confluence.finastra.com/display/SAMI/SAMI+Interfaces)
