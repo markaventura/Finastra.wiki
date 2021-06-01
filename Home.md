@@ -20,4 +20,4 @@ To Read:
 * [SAMI Interfaces](https://confluence.finastra.com/display/SAMI/SAMI+Interfaces)
 
 Terminologies
-* 
+* https://github.com/markaventura/Finastra/wiki/Terminologies
