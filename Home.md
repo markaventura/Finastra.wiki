@@ -18,3 +18,6 @@ To Read:
 * [Ruby Best Practices](https://confluence.finastra.com/display/SER/Ruby+Best+Practices)
 * [Deploying to UAT04](https://confluence.finastra.com/display/SER/Deploying+to+UAT04)
 * [SAMI Interfaces](https://confluence.finastra.com/display/SAMI/SAMI+Interfaces)
+
+Terminologies
+* 
