@@ -21,6 +21,10 @@
   * Web: https://www.lastpass.com/
   * Chrome Extension: https://chrome.google.com/webstore/detail/lastpass-free-password-ma/hdokiejnpimakedhajhdlcegeplioahd
   
+  Duo
+  * Android: https://play.google.com/store/apps/details?hl=en&id=com.duosecurity.duomobile
+  * ios: https://apps.apple.com/us/app/duo-mobile/id422663827
+  
   
 * [Kimble](https://github.com/markaventura/Finastra/wiki/Service-Now-Request:-Kimble)
 * [EPM](https://github.com/markaventura/Finastra/wiki/Service-Now-Request:-EPM)
