@@ -9,5 +9,5 @@ Week 2
 * [Finlearn Courses](https://github.com/markaventura/Finastra/wiki/Finlearn-Courses)
 
 Week 3
-* Request Access for Tools/Accounts 
+* [Request Access for Tools/Accounts](https://github.com/markaventura/Finastra/wiki/Request-Access-for-Tools-Accounts)
 * [Onboarding Videos](https://github.com/markaventura/Finastra/wiki/Onboarding-Videos)
